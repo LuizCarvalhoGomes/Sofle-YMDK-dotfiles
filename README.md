@@ -1,5 +1,6 @@
 # Sofle-YMDK-dotfiles
 Minha configuração de teclado dividido sofle, a principal adaptação para escrever acentos em português são os layers 1 e 2 para ~ e ^
+
 obs: Essa é a versão vendida pela loja YMDK do aliexpress, o firmware não é o mesmo usado pelo sofle opensource.
 ![IMG_20251126_210044208](https://github.com/user-attachments/assets/f8dfe4ea-40ac-4204-b9cf-681a494c4e22)
 
